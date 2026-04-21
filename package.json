@@ -1,0 +1,22 @@
+{
+  "name": "dandam-sanith",
+  "version": "1.0.0",
+  "description": "this is done by sanith",
+  "main": "App..js",
+  "scripts": {
+    "test": "jest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/reddysanith/dandam-sanith.git"
+  },
+  "keywords": [
+    "react"
+  ],
+  "author": "sanith",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/reddysanith/dandam-sanith/issues"
+  },
+  "homepage": "https://github.com/reddysanith/dandam-sanith#readme"
+}
